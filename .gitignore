@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and experiment outputs
+*.log
+logs/
+runs/
+runs_revision_baseline/
+wandb/
+metrics/
+outputs/
+experiments/
+
+# Datasets and large generated files
+data/
+datasets/
+*.pkl
+*.npz
+*.npy
+*.mp4
+*.avi
+
+# Checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+weights/
+
+# Allow selected README media files
+!assets/
+!assets/figures/
+!assets/figures/*.png
+!assets/figures/*.jpg
+!assets/figures/*.jpeg
+!assets/videos/
+!assets/videos/demo.mp4
+
+
+# Trained checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
